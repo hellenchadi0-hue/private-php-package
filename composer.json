@@ -1,0 +1,26 @@
+{
+    "name": "foondamate/private-php-package-proof-of-concept",
+    "description": "This package is for demonstrative purposes",
+    "type": "library",
+    "license": "MIT",
+    "authors": [
+        {
+            "name": "Hellen Chadi",
+            "email": "hellenchadi0@gmail.com"
+        }
+    ],
+    "minimum-stability": "stable",
+    "require-dev": {
+        "phpunit/phpunit": "^9.5"
+    },
+    "autoload": {
+        "psr-4": {
+            "Foondamate\\PrivatePHPPackageProofOfConcept\\": "src/"
+        }
+    },
+    "autoload-dev": {
+        "psr-4": {
+            "Foondamate\\PrivatePHPPackageProofOfConcept\\Tests\\": "Tests/"
+        }
+    }
+}
